@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проверка клипа · HotForge</title>
+<meta name="claude:search" content="Multi-page product website in Ukrainian, Russian and English for a Windows app that turns streams into vertical clips with subtitles. It has a feature list, an interactive clip style workshop, a checker that shows where TikTok, Shorts and Reels buttons cover your own video, a window tour, a guide, questions and answers and a download page, in a dark navy look with bold colour sections and 3D scenes.">
+<meta name="description" content="Открой своё вертикальное видео и посмотри, не закроют ли кнопки TikTok, Shorts и Reels субтитры и всё ли в порядке со звуком.">
+<link rel="alternate" hreflang="uk" href="../perevirka.html"><link rel="alternate" hreflang="ru" href="../ru/perevirka.html"><link rel="alternate" hreflang="en" href="../en/perevirka.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}</script>
+</head>
+<body data-page="perevirka">
+<a class="skip" href="#main">К содержанию</a>
+<div class="bar"><a class="brand" href="index.html"><img src="img/icon.png" alt=""><b>HotForge</b></a><button class="b" id="menu" aria-expanded="false" aria-controls="side">Меню</button></div>
+<div class="side" id="side">
+<a class="brand" href="index.html"><img src="img/icon.png" alt=""><span><b>HotForge</b><span>стримы → шортсы</span></span></a>
+<nav aria-label="Страницы сайта"><a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Главная</a><a class="nav" href="mozhlyvosti.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg>Возможности</a><a class="nav" href="yak-pratsiuie.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8L20 17M8.5 16.2L20 7"/></svg>Как это работает</a><a class="nav" href="maisternia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 16h4M7 13h10"/></svg>Мастерская</a><a class="nav" href="perevirka.html" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Проверка клипа</a><a class="nav" href="ohliad.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16M3 9h6"/></svg>Обзор окон</a><a class="nav" href="posibnyk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></svg>Инструкция</a><a class="nav" href="pytannia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg>Вопросы</a><a class="nav" href="zavantazhyty.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M4 20h16"/></svg>Скачать</a></nav>
+<div class="sp"></div>
+<button class="nav" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg><span>Дневная тема</span></button>
+<div class="langs" role="group" aria-label="Язык сайта"><a href="../perevirka.html" lang="uk" title="Українська">Укр</a><a href="../ru/perevirka.html" lang="ru" title="Русский" aria-current=true>Рус</a><a href="../en/perevirka.html" lang="en" title="English">Eng</a></div>
+<small>версия 0.9.9</small>
+</div>
+<main id="main">
+<section class="phero"><div class="in"><h1>Проверь клип, прежде чем выкладывать</h1><p class="lead">Увидишь своё видео с кнопками TikTok, Shorts и Reels. А ещё сайт найдёт тихий звук, чёрные кадры и пустые паузы. Подойдёт любой клип, не только из программы.</p>
+<div class="row" style="margin-top:26px"><button class="b pri" data-pick>Выбрать видео</button><button class="b" id="demo">Показать на примере</button></div>
+<p style="margin-top:16px">Видео никуда не отправляется: сайт читает его прямо на твоём устройстве.</p></div></section>
+<section class="band" id="check"><div class="in chk">
+<div class="view"><div class="screen" id="scr"><video id="cv" playsinline preload="auto"></video><div class="ui" id="ui" aria-hidden="true"></div><div id="boxes"></div><div class="drop"><b>Перетащи видео сюда</b><span>или нажми, чтобы выбрать</span><span>Ещё можно скопировать файл и нажать Ctrl+V</span><input type="file" id="file" accept="video/*,.mkv,.mov" aria-label="Выбрать видео"></div></div>
+<div class="play"><button class="b" id="play">Смотреть</button><input type="range" id="seek" min="0" max="1" step="0.05" value="0" aria-label="Место в видео"><span id="clock">0:00 / 0:00</span></div></div>
+<div class="rep"><p id="say" role="status" class="mut">Видео ещё не выбрано.</p>
+<div id="nets" class="seg" role="group" aria-label="Соцсеть"><button data-n="tiktok">TikTok</button><button data-n="shorts">Shorts</button><button data-n="reels">Reels</button></div>
+<label class="ck"><input type="checkbox" id="zoneson" checked>Подсветить зоны</label>
+<p class="keys"><span><i class="k red"></i>закрывают кнопки</span><span><i class="k spare"></i>запас, лучше не заходить</span></p>
+<div id="out" hidden><div class="ask"><h2 id="head">Проверяю…</h2><p class="mut" id="fname"></p>
+<p id="hint">Осталось главное: обведи на видео субтитры или лицо, и сайт скажет, будет ли их видно.</p>
+<div class="row"><button class="b purple" id="add">Добавить рамку</button><button class="b" id="clear" hidden>Убрать рамки</button><button class="b" data-pick>Другое видео</button></div></div>
+<ul class="res" id="list"></ul></div></div>
+</div></section>
+<section class="band f f-pink"><div class="in two"><div><h2>Программа проверяет это сама</h2><p class="lead">Субтитры сразу встают вне кнопок, громкость выравнивается, а длинные паузы вырезаются.</p><div class="row" style="margin-top:26px"><a class="b" href="mozhlyvosti.html">Все возможности</a></div></div>
+<div><h3>Насколько точны зоны</h3><p style="margin-top:10px;color:var(--text2)">Соцсети часто меняют вид и не дают единых размеров, поэтому зоны примерные. Запас взят из программы: он больше, чтобы хватило на длинное описание и разные телефоны.</p></div></div></section>
+
+<footer><div class="in">
+<div><p>HotForge, версия 0.9.9. Программа для Windows, которая делает из стримов вертикальные клипы.</p>
+<p style="margin-top:8px">Клипы, каналы и цифры на картинках придуманы для примера, стример нарисован. Кадры из видео по лицензии CC BY: <a href="https://www.youtube.com/watch?v=XBIaqOm0RKQ">GameplaysForFree</a>, <a href="https://www.youtube.com/watch?v=7ZzBSTWf_ik">Rephyr</a>, <a href="https://www.youtube.com/watch?v=pZWNaXETIJU">RAW EGG PEELING ASMR</a>, <a href="https://www.youtube.com/watch?v=i6Xz0BYuzNg">AmberLight ASMR</a>. Кадры обрезаны.</p></div>
+<nav aria-label="Страницы внизу"><a href="index.html">Главная</a><a href="mozhlyvosti.html">Возможности</a><a href="yak-pratsiuie.html">Как это работает</a><a href="maisternia.html">Мастерская</a><a href="perevirka.html">Проверка клипа</a><a href="ohliad.html">Обзор окон</a><a href="posibnyk.html">Инструкция</a><a href="pytannia.html">Вопросы</a><a href="zavantazhyty.html">Скачать</a></nav>
+</div></footer>
+</main>
+<script src="js/check.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

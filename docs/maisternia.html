@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Майстерня оформлення · HotForge</title>
+<meta name="claude:search" content="Multi-page product website in Ukrainian, Russian and English for a Windows app that turns streams into vertical clips with subtitles. It has a feature list, an interactive clip style workshop, a checker that shows where TikTok, Shorts and Reels buttons cover your own video, a window tour, a guide, questions and answers and a download page, in a dark navy look with bold colour sections and 3D scenes.">
+<meta name="description" content="Спробуй стилі субтитрів, компоновку, залипалку й ефекти кліпу просто у браузері.">
+<link rel="alternate" hreflang="uk" href="maisternia.html"><link rel="alternate" hreflang="ru" href="ru/maisternia.html"><link rel="alternate" hreflang="en" href="en/maisternia.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}</script>
+</head>
+<body data-page="maisternia">
+<a class="skip" href="#main">До змісту</a>
+<div class="bar"><a class="brand" href="index.html"><img src="img/icon.png" alt=""><b>HotForge</b></a><button class="b" id="menu" aria-expanded="false" aria-controls="side">Меню</button></div>
+<div class="side" id="side">
+<a class="brand" href="index.html"><img src="img/icon.png" alt=""><span><b>HotForge</b><span>стріми → шортси</span></span></a>
+<nav aria-label="Сторінки сайту"><a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Головна</a><a class="nav" href="mozhlyvosti.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg>Можливості</a><a class="nav" href="yak-pratsiuie.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8L20 17M8.5 16.2L20 7"/></svg>Як це працює</a><a class="nav" href="maisternia.html" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 16h4M7 13h10"/></svg>Майстерня</a><a class="nav" href="perevirka.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Перевірка кліпу</a><a class="nav" href="ohliad.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16M3 9h6"/></svg>Огляд вікон</a><a class="nav" href="posibnyk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></svg>Посібник</a><a class="nav" href="pytannia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg>Питання</a><a class="nav" href="zavantazhyty.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M4 20h16"/></svg>Завантажити</a></nav>
+<div class="sp"></div>
+<button class="nav" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg><span>Денна тема</span></button>
+<div class="langs" role="group" aria-label="Мова сайту"><a href="maisternia.html" lang="uk" title="Українська" aria-current=true>Укр</a><a href="ru/maisternia.html" lang="ru" title="Русский">Рус</a><a href="en/maisternia.html" lang="en" title="English">Eng</a></div>
+<small>версія 0.9.9</small>
+</div>
+<main id="main">
+<section class="band"><div class="in lab" id="lab">
+<div class="ctl"><div><h1>Майстерня кліпу</h1><p class="lead">Збери свій стиль, дивись на телефон і перенеси готовий набір у програму.</p></div>
+<fieldset><legend>Компоновка</legend><div class="seg"><button data-k="layout" data-v="game">Гра крупно</button><button data-k="layout" data-v="split">Стрімер і залипалка</button><button data-k="layout" data-v="watch">Дивиться відео</button></div><p class="mut" id="why" style="margin-top:10px"></p></fieldset>
+<fieldset><legend>Субтитри</legend><div class="seg"><button data-k="sub" data-v="words">Слово за словом</button><button data-k="sub" data-v="lines">Класичні рядки</button><button data-k="sub" data-v="none">Без субтитрів</button></div></fieldset>
+<fieldset id="tb"><legend>Стиль субтитрів</legend><div class="seg"><button data-k="theme" data-v="classic">Класика</button><button data-k="theme" data-v="neon">Неон</button><button data-k="theme" data-v="box">Плашка</button><button data-k="theme" data-v="pop">Поп</button><button data-k="theme" data-v="minimal">Мінімал</button><button data-k="theme" data-v="bounce">Стрибок</button><button data-k="theme" data-v="wiggle">Качання</button></div></fieldset>
+<div id="pb"><label class="lg" for="pct">Розмір нижньої частини <span id="pv"></span></label><input type="range" id="pct" min="20" max="40" value="28"></div>
+<fieldset><legend>Ефекти</legend><div class="cks"><label class="ck"><input type="checkbox" data-c="hookOn" checked>Заголовок-хук</label><label class="ck"><input type="checkbox" data-c="zoom" checked>Зум на емоціях</label><label class="ck"><input type="checkbox" data-c="emojiOn" checked>Емодзі</label><label class="ck"><input type="checkbox" data-c="bar" checked>Смужка прогресу</label><label class="ck"><input type="checkbox" data-c="creditOn" checked>Нік стрімера</label><label class="ck"><input type="checkbox" data-c="nickOn" checked>Твій нік</label></div></fieldset>
+<div id="nb"><label class="lg" for="nick">Який у тебе нік</label><input type="text" id="nick" maxlength="32" placeholder="@demo.clips" autocomplete="off" spellcheck="false"></div>
+<div class="only"><h2>Лише для перегляду</h2><p class="mut">Це змінює приклад на телефоні, але в програму не переноситься: там стрім, заголовок і залипалка будуть твої.</p>
+<fieldset id="gb"><legend>Картинка зі стріму</legend><div class="seg"><button data-k="game" data-v="run">Пляж</button><button data-k="game" data-v="lava">Лава</button><button data-k="game" data-v="farm">Ферма</button><button data-k="game" data-v="cave">Печера</button></div></fieldset>
+<fieldset id="fb"><legend>Залипалка</legend><div class="seg"><button data-k="filler" data-v="sand">Пісок</button><button data-k="filler" data-v="clay">Глина</button><button data-k="filler" data-v="slime">Зелена глина</button><button data-k="filler" data-v="jump">Паркур</button></div></fieldset>
+<div id="hb"><label class="lg" for="hook">Заголовок-хук</label><input type="text" id="hook" maxlength="48" value="Один стрибок до фінішу" autocomplete="off"></div>
+<div class="cks"><label class="ck"><input type="checkbox" data-c="cam" checked>Віконце вебки</label><label class="ck"><input type="checkbox" id="zon">Зони соцмереж</label></div></div></div>
+<div class="see" data-tilt="-14,4"><div class="phone"><canvas id="labcv" width="540" height="960" role="img" aria-label="Перегляд кліпу з вибраними налаштуваннями"></canvas><div class="zones" id="zones" hidden><i style="left:0;right:0;top:0;height:11%">вкладки й пошук</i><i style="right:0;top:33.3%;width:14%;height:42.2%">лайки</i><i style="left:0;right:0;bottom:0;height:24.5%">нік, опис і музика</i></div></div>
+<div class="row mid"><button class="b purple" id="mix">Випадковий стиль</button><button class="b" id="reset">Скинути</button></div></div>
+</div></section>
+<section class="band f f-orange" id="kod"><div class="in two"><div><h2>Перенеси стиль у програму</h2><ol class="how" style="margin-top:22px"><li><div>Натисни «Скопіювати стиль».</div></li><li><div>У програмі відкрий «Нарізка» і в блоці «Оформлення» натисни «Вставити стиль».</div></li><li><div>Перевір список змін і натисни «Зберегти й застосувати». З'явиться новий шаблон.</div></li></ol></div>
+<div class="code"><label class="lg" for="code">Код твого стилю</label><textarea id="code" rows="4" readonly spellcheck="false"></textarea><button class="b" id="copy">Скопіювати стиль</button><p id="copied" role="status"></p><p class="mut">Решта налаштувань програми не зміниться. Код можна надіслати й другу.</p></div></div></section>
+<section class="band f f-purple"><div class="in"><div class="head"><h2>Сім стилів субтитрів</h2><p class="lead">Крути карусель пальцем, мишкою або кнопками.</p></div>
+<div class="ring" id="ring"><div></div></div><div class="row" style="justify-content:center;margin-top:12px"><button class="b" id="rp">Попередній</button><button class="b" id="rn">Наступний</button></div></div></section>
+<section class="band cta"><div class="in"><div><h2>Для кожного стрімера свій стиль</h2><p class="lead">Збережений шаблон можна призначити окремому каналу.</p></div><a class="b pri" href="posibnyk.html#oformlennia">Як це зробити</a></div></section>
+
+<footer><div class="in">
+<div><p>HotForge, версія 0.9.9. Програма для Windows, що робить зі стрімів вертикальні кліпи.</p>
+<p style="margin-top:8px">Кліпи, канали й цифри на картинках придумані для прикладу, стрімера намальовано. Кадри з відео за ліцензією CC BY: <a href="https://www.youtube.com/watch?v=XBIaqOm0RKQ">GameplaysForFree</a>, <a href="https://www.youtube.com/watch?v=7ZzBSTWf_ik">Rephyr</a>, <a href="https://www.youtube.com/watch?v=pZWNaXETIJU">RAW EGG PEELING ASMR</a>, <a href="https://www.youtube.com/watch?v=i6Xz0BYuzNg">AmberLight ASMR</a>. Кадри обрізано.</p></div>
+<nav aria-label="Сторінки внизу"><a href="index.html">Головна</a><a href="mozhlyvosti.html">Можливості</a><a href="yak-pratsiuie.html">Як це працює</a><a href="maisternia.html">Майстерня</a><a href="perevirka.html">Перевірка кліпу</a><a href="ohliad.html">Огляд вікон</a><a href="posibnyk.html">Посібник</a><a href="pytannia.html">Питання</a><a href="zavantazhyty.html">Завантажити</a></nav>
+</div></footer>
+</main>
+<script src="js/frames.js"></script>
+<script src="js/clip.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

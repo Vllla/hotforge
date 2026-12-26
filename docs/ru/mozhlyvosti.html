@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Возможности · HotForge</title>
+<meta name="claude:search" content="Multi-page product website in Ukrainian, Russian and English for a Windows app that turns streams into vertical clips with subtitles. It has a feature list, an interactive clip style workshop, a checker that shows where TikTok, Shorts and Reels buttons cover your own video, a window tour, a guide, questions and answers and a download page, in a dark navy look with bold colour sections and 3D scenes.">
+<meta name="description" content="Полный список функций: поиск моментов, монтаж, перевод, контроль качества, слежение за стримерами, Telegram и публикация.">
+<link rel="alternate" hreflang="uk" href="../mozhlyvosti.html"><link rel="alternate" hreflang="ru" href="../ru/mozhlyvosti.html"><link rel="alternate" hreflang="en" href="../en/mozhlyvosti.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}</script>
+</head>
+<body data-page="mozhlyvosti">
+<a class="skip" href="#main">К содержанию</a>
+<div class="bar"><a class="brand" href="index.html"><img src="img/icon.png" alt=""><b>HotForge</b></a><button class="b" id="menu" aria-expanded="false" aria-controls="side">Меню</button></div>
+<div class="side" id="side">
+<a class="brand" href="index.html"><img src="img/icon.png" alt=""><span><b>HotForge</b><span>стримы → шортсы</span></span></a>
+<nav aria-label="Страницы сайта"><a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Главная</a><a class="nav" href="mozhlyvosti.html" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg>Возможности</a><a class="nav" href="yak-pratsiuie.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8L20 17M8.5 16.2L20 7"/></svg>Как это работает</a><a class="nav" href="maisternia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 16h4M7 13h10"/></svg>Мастерская</a><a class="nav" href="perevirka.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Проверка клипа</a><a class="nav" href="ohliad.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16M3 9h6"/></svg>Обзор окон</a><a class="nav" href="posibnyk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></svg>Инструкция</a><a class="nav" href="pytannia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg>Вопросы</a><a class="nav" href="zavantazhyty.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M4 20h16"/></svg>Скачать</a></nav>
+<div class="sp"></div>
+<button class="nav" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg><span>Дневная тема</span></button>
+<div class="langs" role="group" aria-label="Язык сайта"><a href="../mozhlyvosti.html" lang="uk" title="Українська">Укр</a><a href="../ru/mozhlyvosti.html" lang="ru" title="Русский" aria-current=true>Рус</a><a href="../en/mozhlyvosti.html" lang="en" title="English">Eng</a></div>
+<small>версия 0.9.9</small>
+</div>
+<main id="main">
+<section class="phero"><div class="in"><h1>Что умеет программа</h1><p class="lead">Всё собрано по задачам. Ищешь что-то одно? Напиши слово, например «музыка» или «чат».</p></div></section>
+<section class="band" style="padding-top:36px"><div class="in">
+<div class="find"><input type="search" id="q" placeholder="Найти возможность" aria-label="Найти возможность"><span class="mut" id="qn" aria-live="polite"></span></div>
+<p id="none" hidden style="padding:24px 0">Ничего не нашлось. Попробуй слово покороче.</p>
+
+<article class="grp"><header><h2>Находит моменты</h2><p>Клип начинается там, где понятно, что происходит, и заканчивается на завершённой мысли.</p></header><div class="fs">
+<div data-f><h3>Умный поиск</h3><p>Локальный ИИ читает текст стрима и выбирает реакции, истории, споры и провалы в игре.</p></div>
+<div data-f><h3>Найти момент, где…</h3><p>Опиши словами: «где он спорит с чатом». Программа нарежет только то, что подходит.</p></div>
+<div data-f><h3>Смех, крик, громкость</h3><p>Программа слышит эмоции, даже когда слова обычные.</p></div>
+<div data-f><h3>Экшен без слов</h3><p>Взрывы, выстрелы и резкая смена картинки подсказывают момент, когда стример молчит.</p></div>
+<div data-f><h3>Чат Twitch вживую</h3><p>Всплески «ахаха» и KEKW во время эфира становятся подсказками. Ники и тексты не сохраняются.</p></div>
+<div data-f><h3>Клипы зрителей</h3><p>Если зрители уже клипнули момент на Twitch, он получает большой бонус.</p></div>
+<div data-f><h3>Пропуск пустого</h3><p>Стример отошёл или Twitch заглушил звук? Такие куски в клип не попадают.</p></div>
+<div data-f><h3>Обучение на твоём вкусе</h3><p>Примерно после 8 оценок в «Разборе» программа ищет моменты, похожие на твои топы.</p></div>
+</div></article>
+
+<article class="grp"><header><h2>Монтирует</h2><p>Кадр 9:16, понятный с первой секунды. Большинство настроек можно попробовать в <a href="maisternia.html">Мастерской</a>.</p></header><div class="fs">
+<div data-f><h3>Слежение за лицом</h3><p>Кадр движется за стримером. Чёрные полосы вокруг вебки убираются.</p></div>
+<div data-f><h3>Автоматическая компоновка</h3><p>Игра, реакция, разговор или подкаст получают разное расположение кадра.</p></div>
+<div data-f><h3>Субтитры слово за словом</h3><p>Семь стилей, два из них анимированные. В текст идёт только то, что говорит стример, а не персонажи игры.</p></div>
+<div data-f><h3>Заголовок-хук</h3><p>ИИ пишет интригующую надпись на первые 3 секунды. Её можно изменить.</p></div>
+<div data-f><h3>Тизер в начале</h3><p>Сначала две секунды самого яркого, потом вспышка и клип с начала.</p></div>
+<div data-f><h3>Залипалка снизу</h3><p>В комплекте 4 видео: два паркура, кинетический песок и глина. Можно добавить свои.</p></div>
+<div data-f><h3>Зум, эмодзи, полоска прогресса</h3><p>Камера приближается на эмоциях, эмодзи выпрыгивают к словам.</p></div>
+<div data-f><h3>Музыка под голос</h3><p>10 свободных треков. Когда стример говорит, музыка сама становится тише.</p></div>
+<div data-f><h3>Вырезание пауз</h3><p>Молчание и «эээ» исчезают, но не больше четверти клипа, чтобы не потерять игру.</p></div>
+<div data-f><h3>Флешбэк</h3><p>Если вспоминают что-то раньше, программа вставит тот момент с подписью «14 мин назад».</p></div>
+<div data-f><h3>Режим «2 человека»</h3><p>Для подкастов: камера переключается на того, кто говорит.</p></div>
+<div data-f><h3>Обложка</h3><p>Яркий кадр с лицом и большим хуком для каждого клипа.</p></div>
+</div></article>
+
+<article class="grp"><header><h2>Переводит и озвучивает</h2><p>Английский стрим может стать клипом на украинском или русском.</p></header><div class="fs">
+<div data-f><h3>Перевод субтитров</h3><p>Украинский, русский, английский. Работает без интернета, фразами, а не слово в слово.</p></div>
+<div data-f><h3>«Живые» голоса</h3><p>Остап и Полина на украинском, Дмитрий и Светлана на русском. Для них нужен интернет, без него есть офлайн-голос.</p></div>
+<div data-f><h3>Озвучивается только стример</h3><p>Персонажи игры и другие люди остаются с оригинальным звуком.</p></div>
+<div data-f><h3>Словарь имён</h3><p>Научи программу правильно писать ники и названия, даже в падежах.</p></div>
+</div></article>
+
+<article class="grp"><header><h2>Проверяет</h2><p>Чтобы ты не находил ошибки уже после публикации.</p></header><div class="fs">
+<div data-f><h3>Автоконтроль качества</h3><p>Лицо, субтитры, звук, чёрный экран, оборванная фраза. Что можно, исправляется само.</p></div>
+<div data-f><h3>Прогноз удержания</h3><p>График показывает, где зрители, скорее всего, пролистнут. Скучные места подрезаются.</p></div>
+<div data-f><h3>Оценка «вирусности»</h3><p>Число 0–100 подсказывает, что выкладывать первым. Это подсказка, а не гарантия.</p></div>
+<div data-f><h3>Запикивание мата</h3><p>«Пи-и-ип» в звуке и звёздочки в тексте. Есть режим только для самого грубого.</p></div>
+<div data-f><h3>Предупреждение о музыке</h3><p>Метка, если на стриме, похоже, играла чужая песня.</p></div>
+<div data-f><h3>Безопасные зоны</h3><p>Субтитры и вебка не прячутся под кнопками TikTok, Shorts и Reels.</p></div>
+</div></article>
+
+<article class="grp"><header><h2>Работает без тебя</h2><p>Программа может жить в трее возле часов.</p></header><div class="fs">
+<div data-f><h3>Слежение за каналами</h3><p>Новая запись на Twitch, YouTube или Kick нарезается сама.</p></div>
+<div data-f><h3>Охотник</h3><p>Клипы из эфира, пока он ещё идёт. Можно задать, сколько в час.</p></div>
+<div data-f><h3>Очередь на ночь</h3><p>Добавь несколько стримов. В конце компьютер может выключиться сам.</p></div>
+<div data-f><h3>Пульт в Telegram</h3><p>Кинь своему боту ссылку, и нарезка начнётся. Готовые клипы придут в чат.</p></div>
+<div data-f><h3>Стиль для каждого стримера</h3><p>Игровому один шаблон, подкастеру другой.</p></div>
+<div data-f><h3>Самообслуживание</h3><p>Загрузчик стримов обновляется сам, старый кэш убирается.</p></div>
+</div></article>
+
+<article class="grp"><header><h2>Помогает с клипами дальше</h2><p>От мелкой правки до публикации.</p></header><div class="fs">
+<div data-f><h3>Редактор клипа</h3><p>Границы, текст, хук, рамка вебки, стиль. Перемонтаж занимает около минуты.</p></div>
+<div data-f><h3>Варианты A/B</h3><p>Копия клипа с другим хуком и стилем, чтобы сравнить просмотры.</p></div>
+<div data-f><h3>Подборка ТОП моментов</h3><p>Отсчёт №5 → №1 в одном видео, переходы попадают в такт музыки.</p></div>
+<div data-f><h3>Описание и хештеги</h3><p>ИИ пишет подпись и 4–7 хештегов по теме.</p></div>
+<div data-f><h3>Публикация (бета)</h3><p>Очередь для YouTube и Instagram, черновики для TikTok. Нужны твои бесплатные ключи.</p></div>
+<div data-f><h3>Помощник</h3><p>Чат внутри программы, который объясняет функции простыми словами.</p></div>
+</div></article>
+</div></section>
+<section class="band cta"><div class="in"><h2>Начни с одного стрима</h2><div class="row"><a class="b pri" href="zavantazhyty.html">Скачать</a><a class="b" href="posibnyk.html#pershyi">Как сделать первый клип</a></div></div></section>
+
+<footer><div class="in">
+<div><p>HotForge, версия 0.9.9. Программа для Windows, которая делает из стримов вертикальные клипы.</p>
+<p style="margin-top:8px">Клипы, каналы и цифры на картинках придуманы для примера, стример нарисован. Кадры из видео по лицензии CC BY: <a href="https://www.youtube.com/watch?v=XBIaqOm0RKQ">GameplaysForFree</a>, <a href="https://www.youtube.com/watch?v=7ZzBSTWf_ik">Rephyr</a>, <a href="https://www.youtube.com/watch?v=pZWNaXETIJU">RAW EGG PEELING ASMR</a>, <a href="https://www.youtube.com/watch?v=i6Xz0BYuzNg">AmberLight ASMR</a>. Кадры обрезаны.</p></div>
+<nav aria-label="Страницы внизу"><a href="index.html">Главная</a><a href="mozhlyvosti.html">Возможности</a><a href="yak-pratsiuie.html">Как это работает</a><a href="maisternia.html">Мастерская</a><a href="perevirka.html">Проверка клипа</a><a href="ohliad.html">Обзор окон</a><a href="posibnyk.html">Инструкция</a><a href="pytannia.html">Вопросы</a><a href="zavantazhyty.html">Скачать</a></nav>
+</div></footer>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>
