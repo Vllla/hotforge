@@ -6,7 +6,7 @@ Windows app that turns long streams (Twitch, YouTube, Kick) into vertical 9:16 c
 
 ## Install
 
-1. Download [HotForge-0.9.9-setup.exe](https://github.com/Vllla/hotforge/releases/download/v0.9.9/HotForge-0.9.9-setup.exe) (about 5 MB) and run it.
+1. Download [HotForge-0.9.9-setup.exe](https://github.com/Vllla/hotforge/releases/download/v0.9.9/HotForge-0.9.9-setup.exe) (about 2 MB) and run it.
 2. It downloads the remaining 10 GB by itself. If the connection drops, run it again: the download continues.
 3. Windows 10 or 11, 64-bit, 8 GB of RAM, about 22 GB free during the installation.
 
