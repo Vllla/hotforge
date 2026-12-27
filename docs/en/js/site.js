@@ -13,7 +13,12 @@
 
   // меню й тема
   const tb = $('#theme'), tl = () => { const l = root.dataset.theme === 'light'; $('span', tb).textContent = l ? 'Dark theme' : 'Light theme'; }; tl();
-  tb.onclick = () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; store.set('theme', root.dataset.theme); tl(); dispatchEvent(new Event('themechange')); };
+  const flip = () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; store.set('theme', root.dataset.theme); tl(); dispatchEvent(new Event('themechange')); };
+  // нова тема проходить сторінку хвилею зліва направо (вигляд — у site.css); старий браузер або «менше руху» — одразу
+  let wave = null;
+  tb.onclick = () => { if (wave) wave.skipTransition(); if (still || !document.startViewTransition) return flip();
+    root.classList.add('wave'); const w = wave = document.startViewTransition(flip); w.ready.catch(() => { });
+    w.finished.finally(() => { if (wave === w) { wave = null; root.classList.remove('wave'); } }); };
   const menu = $('#menu'), open = v => { document.body.classList.toggle('open', v); menu.setAttribute('aria-expanded', v); if (v) $('.side a').focus(); };
   menu.onclick = e => { e.stopPropagation(); open(!document.body.classList.contains('open')); };
   document.addEventListener('click', e => { if (!e.target.closest('.side')) open(false); });

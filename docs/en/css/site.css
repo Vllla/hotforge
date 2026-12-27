@@ -195,3 +195,10 @@ details:nth-of-type(5n+1){--gc:var(--c-orange)}details:nth-of-type(5n+2){--gc:va
 .only{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:20px}.only h2{font-size:22px}.row.mid{justify-content:center;margin-top:28px}
 .code{display:grid;gap:12px}.code textarea{width:100%;resize:vertical;font:15px/1.5 Consolas,monospace;color:var(--text);background:var(--in);border:1px solid var(--inb);border-radius:10px;padding:12px;overflow-wrap:anywhere;word-break:break-all}.code .b{justify-self:start}.code .lg{font-weight:600}
 @media(max-width:900px){.chk{grid-template-columns:minmax(0,1fr)}.view{position:static}.screen{width:min(100%,320px)}}
+/* кнопка теми: сонце — увімкнути денну, місяць — нічну */
+#theme .moon,:root[data-theme=light] #theme .sun{display:none}:root[data-theme=light] #theme .moon{display:inline}
+/* зміна теми: нова проступає м'якою хвилею зліва направо */
+.wave::view-transition{pointer-events:none}
+.wave::view-transition-old(root),.wave::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.wave::view-transition-new(root){-webkit-mask:linear-gradient(90deg,#000 41%,#0000 59%) 100% 0/250% 100% no-repeat;mask:linear-gradient(90deg,#000 41%,#0000 59%) 100% 0/250% 100% no-repeat;animation:wave .9s cubic-bezier(.37,0,.63,1) both}
+@keyframes wave{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
