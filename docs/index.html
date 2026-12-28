@@ -20,7 +20,7 @@
 <div class="sp"></div>
 <button class="nav" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></g><path class="moon" d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span>Денна тема</span></button>
 <div class="langs" role="group" aria-label="Мова сайту"><a href="index.html" lang="uk" title="Українська" aria-current=true>Укр</a><a href="ru/index.html" lang="ru" title="Русский">Рус</a><a href="en/index.html" lang="en" title="English">Eng</a></div>
-<small>версія 0.9.10</small>
+<small>версія 0.9.11</small>
 </div>
 <main id="main">
 <section class="hero">
@@ -42,17 +42,23 @@
 </div></section>
 
 <section class="band f f-blue"><div class="in two">
-<div class="tilt" data-tilt="-15,5"><div class="win"><img src="img/clips.webp" width="1440" height="900" alt="Вікно «Готові кліпи»: список стрімів і п'ять готових вертикальних кліпів з оцінками"></div></div>
-<div><h2>Готові кліпи лежать по полицях</h2><p class="lead">Кожен стрім має свою групу. Під кліпом видно тривалість, оцінку «вірусності» 0–100 і прогноз, скільки глядачів досмотрять до кінця.</p>
-<p style="margin-top:16px;color:var(--text2)">Слабкі кліпи програма відкладає окремо, але не видаляє. Будь-який можна відкрити в редакторі, виправити слово чи зсунути межі.</p>
+<div class="tilt" data-tilt="-15,5"><div class="win"><img src="img/clips.webp" width="1440" height="900" alt="Вікно «Готові кліпи»: список стрімів і готові вертикальні кліпи з мітками етапів"></div></div>
+<div><h2>Готові кліпи лежать по полицях</h2><p class="lead">Кожен стрім підписано іменем стрімера й датою. Кольорова смужка на кліпі показує, на якому він етапі, а числа під ним — оцінку й прогноз перегляду.</p>
+<p style="margin-top:16px;color:var(--text2)">Для кожного кліпу є чотири кнопки: в публікацію, топ, переробити або не потрібен. Слабкі програма відкладає окремо, але не видаляє.</p>
 <div class="row" style="margin-top:26px"><a class="b" href="ohliad.html">Оглянути всі вікна</a></div></div>
+</div></section>
+
+<section class="band"><div class="in two">
+<div><h2>Подивився, вирішив, пішов далі</h2><p class="lead">Кліп відкривається на весь екран, а кнопки стоять поруч. Не сподобався заголовок чи музика? Натисни «Переробити» й напиши, що змінити.</p>
+<div class="row" style="margin-top:26px"><a class="b" href="ohliad.html#redaktor">Подивитися редактор</a></div></div>
+<div class="tilt" data-tilt="15,5"><div class="win"><img src="img/full.webp" width="1440" height="900" alt="Кліп на весь екран, праворуч кнопки рішення"></div></div>
 </div></section>
 
 <section class="band"><div class="in">
 <div class="head"><h2>Три способи отримати кліпи</h2></div>
 <div class="ways">
 <div class="way f f-green"><h3>Дати посилання</h3><p>Один запис або ціла черга на ніч. Після роботи програма може сама вимкнути комп'ютер.</p><a class="b" href="posibnyk.html#pershyi">Перший кліп</a></div>
-<div class="way f f-purple"><h3>Додати стрімера</h3><p>Програма перевіряє канал і сама ріже кожен новий стрім. Можна лише вночі, щоб удень ноутбук був вільний.</p><a class="b" href="posibnyk.html#strimery">Стеження</a></div>
+<div class="way f f-purple"><h3>Додати стрімера</h3><p>Програма перевіряє канали й сама ріже нові стріми. Ти вибираєш, кого і в якому порядку, а нарізати можна лише вночі.</p><a class="b" href="posibnyk.html#strimery">Стеження</a></div>
 <div class="way f f-orange"><h3>Ловити ефір наживо</h3><p>«Охотник» слухає стрім, поки той іде, і монтує яскравий момент одразу. Кліп може прийти тобі в Telegram.</p><a class="b" href="posibnyk.html#efir">Охотник</a></div>
 </div></div></section>
 
@@ -69,13 +75,13 @@
 
 <section class="band f f-teal"><div class="in two">
 <div><h2>Працює на звичайному ноутбуці</h2><p class="lead">Програму зроблено й перевірено на ноутбуці з 8 ГБ пам'яті й без відеокарти.</p></div>
-<div><ul><li><b>Без підписки.</b> Усі інструменти всередині безкоштовні.</li><li><b>Обробка на твоєму комп'ютері.</b> Розпізнавання, ШІ й монтаж не йдуть у хмару.</li><li><b>Інтернет потрібен</b>, щоб скачати стрім, озвучити переклад «живим» голосом і викласти кліп.</li><li><b>Три мови інтерфейсу:</b> українська, російська, англійська.</li></ul></div>
+<div><ul><li><b>Без підписки.</b> Усі інструменти всередині безкоштовні.</li><li><b>Обробка на твоєму комп'ютері.</b> Розпізнавання, ШІ й монтаж працюють без хмари. Нейромережі з інтернету можна підключити за бажанням.</li><li><b>Інтернет потрібен</b>, щоб скачати стрім, озвучити переклад «живим» голосом і викласти кліп.</li><li><b>Три мови інтерфейсу:</b> українська, російська, англійська.</li></ul></div>
 </div></section>
 
 <section class="band cta"><div class="in"><div><h2>Перший кліп починається з посилання</h2><p class="lead">Посібник проведе від встановлення до готового відео.</p></div><div class="row"><a class="b pri" href="zavantazhyty.html">Завантажити</a><a class="b" href="posibnyk.html">Відкрити посібник</a></div></div></section>
 
 <footer><div class="in">
-<div><p>HotForge, версія 0.9.10. Програма для Windows, що робить зі стрімів вертикальні кліпи.</p>
+<div><p>HotForge, версія 0.9.11. Програма для Windows, що робить зі стрімів вертикальні кліпи.</p>
 <p style="margin-top:8px">Кліпи, канали й цифри на картинках придумані для прикладу, стрімера намальовано. Кадри з відео за ліцензією CC BY: <a href="https://www.youtube.com/watch?v=XBIaqOm0RKQ">GameplaysForFree</a>, <a href="https://www.youtube.com/watch?v=7ZzBSTWf_ik">Rephyr</a>, <a href="https://www.youtube.com/watch?v=pZWNaXETIJU">RAW EGG PEELING ASMR</a>, <a href="https://www.youtube.com/watch?v=i6Xz0BYuzNg">AmberLight ASMR</a>. Кадри обрізано.</p></div>
 <nav aria-label="Сторінки внизу"><a href="index.html">Головна</a><a href="mozhlyvosti.html">Можливості</a><a href="yak-pratsiuie.html">Як це працює</a><a href="maisternia.html">Майстерня</a><a href="perevirka.html">Перевірка кліпу</a><a href="ohliad.html">Огляд вікон</a><a href="posibnyk.html">Посібник</a><a href="pytannia.html">Питання</a><a href="zavantazhyty.html">Завантажити</a><a href="privatnist.html">Конфіденційність</a><a href="umovy.html">Умови користування</a></nav>
 </div></footer>

@@ -1,12 +1,12 @@
 {
- "version": "0.9.10",
+ "version": "0.9.11",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.10/HotForge-0.9.10-update.exe",
- "size": 7534516,
- "sha256": "d4420a660870ec2daa54f0c75090192851f32e4c3dd3afe9dc2a2bf7a18a9acd",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.11/HotForge-0.9.11-update.exe",
+ "size": 8499904,
+ "sha256": "aa7ebf05e3b71cd7999e34ffd8a84b47ace7ca067a72ebc870f4da0ea95779e9",
  "notes": {
-  "uk": "• Музика під настрій кожного кліпу\n• Мат закривається акуратно: шість звуків на вибір і зірочки в тексті\n• Хештеги, які справді шукають, і чіпкі назви\n• Мітки на кліпах: чекає рішення, у черзі, викладено\n• Кеш показує, які стріми вже не потрібні\n• Стрічка на телефоні більше не зависає\n• Програма оновлюється сама, без завантаження 10 ГБ",
-  "ru": "• Музыка под настроение каждого клипа\n• Мат закрывается аккуратно: шесть звуков на выбор и звёздочки в тексте\n• Хештеги, которые правда ищут, и цепляющие названия\n• Метки на клипах: ждёт решения, в очереди, выложен\n• Кэш показывает, какие стримы уже не нужны\n• Лента на телефоне больше не зависает\n• Программа обновляется сама, без загрузки 10 ГБ",
-  "en": "• Music that fits the mood of each clip\n• Neater censoring: six sounds to choose from and asterisks in the text\n• Hashtags people really search for, and catchier titles\n• Labels on clips: to review, queued, posted\n• The cache shows which streams are no longer needed\n• The phone feed no longer freezes\n• The app updates itself without downloading 10 GB"
+  "uk": "• Рішення по кліпу одним кліком: у публікацію, топ, переробити, не потрібен — у галереї, редакторі й на весь екран\n• Знайти фразу: один кліп із кількох моментів\n• Автонарізка питає, кого різати й у якому порядку\n• Помічник сам додає стрімера: «додай Мелстроя в програму»\n• Усі кліпи з усіх стрімів в одному списку\n• Стріми підписано датою, а не номером\n• Кольорове меню й сторінки\n• На «Нарізці» на виду лише головне",
+  "ru": "• Решение по клипу одним кликом: в публикацию, топ, переделать, не нужен — в галерее, редакторе и на весь экран\n• Найти фразу: один клип из нескольких моментов\n• Автонарезка спрашивает, кого резать и в каком порядке\n• Помощник сам добавляет стримера: «добавь Мелстроя в прогу»\n• Все клипы со всех стримов в одном списке\n• Стримы подписаны датой, а не номером\n• Цветное меню и страницы\n• На «Нарезке» на виду только главное",
+  "en": "• Decide on a clip in one click: publish, top, redo, not needed — in the gallery, the editor and full screen\n• Find a phrase: one clip from several moments\n• Auto-cutting asks who to cut and in what order\n• The helper adds a streamer for you: “add Mellstroy to the app”\n• All clips from every stream in one list\n• Streams are labelled by date, not by number\n• Colourful menu and pages\n• “Cutting” shows only the main settings"
  }
 }
