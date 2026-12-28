@@ -1,12 +1,13 @@
 {
- "version": "0.9.11",
+ "version": "0.9.12",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.11/HotForge-0.9.11-update.exe",
- "size": 8499904,
- "sha256": "aa7ebf05e3b71cd7999e34ffd8a84b47ace7ca067a72ebc870f4da0ea95779e9",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.12/HotForge-0.9.12-update.exe",
+ "size": 8519147,
+ "sha256": "d3fa12715a48acc840c699f3eb7474d5ffb47573147cbfafca227e8163bdf0c0",
+ "sig": "5635a74d3a04f05835465f5f503e7c4886cb91e1f9af3e6f6b579ac7a27d0b1805b6430a9aac6ea79721114c2f061ae85868cb725538c1a811216344ab957a04",
  "notes": {
-  "uk": "• Рішення по кліпу одним кліком: у публікацію, топ, переробити, не потрібен — у галереї, редакторі й на весь екран\n• Знайти фразу: один кліп із кількох моментів\n• Автонарізка питає, кого різати й у якому порядку\n• Помічник сам додає стрімера: «додай Мелстроя в програму»\n• Усі кліпи з усіх стрімів в одному списку\n• Стріми підписано датою, а не номером\n• Кольорове меню й сторінки\n• На «Нарізці» на виду лише головне",
-  "ru": "• Решение по клипу одним кликом: в публикацию, топ, переделать, не нужен — в галерее, редакторе и на весь экран\n• Найти фразу: один клип из нескольких моментов\n• Автонарезка спрашивает, кого резать и в каком порядке\n• Помощник сам добавляет стримера: «добавь Мелстроя в прогу»\n• Все клипы со всех стримов в одном списке\n• Стримы подписаны датой, а не номером\n• Цветное меню и страницы\n• На «Нарезке» на виду только главное",
-  "en": "• Decide on a clip in one click: publish, top, redo, not needed — in the gallery, the editor and full screen\n• Find a phrase: one clip from several moments\n• Auto-cutting asks who to cut and in what order\n• The helper adds a streamer for you: “add Mellstroy to the app”\n• All clips from every stream in one list\n• Streams are labelled by date, not by number\n• Colourful menu and pages\n• “Cutting” shows only the main settings"
+  "uk": "• Викладання переживає обрив інтернету: продовжує з того самого місця й не викладає двічі\n• Автонарізка пропускає стріми, з яких уже є кліпи\n• Програма більше не зависає на виході й відкривається знову\n• Телефон сам знаходить програму після збою, нова іконка\n• Помічник обводить рамкою все, що просиш показати\n• «З чого почати»: підказки для новачка на «Головній»\n• Ключі соцмереж зашифровано, оновлення — з цифровим підписом\n• Кнопка «Звіт про помилку» на сторінці «Помічник»",
+  "ru": "• Публикация переживает обрыв интернета: продолжает с того же места и не выкладывает дважды\n• Автонарезка пропускает стримы, из которых уже есть клипы\n• Программа больше не зависает при выходе и открывается снова\n• Телефон сам находит программу после сбоя, новая иконка\n• Помощник обводит рамкой всё, что просишь показать\n• «С чего начать»: подсказки для новичка на «Главной»\n• Ключи соцсетей зашифрованы, обновления — с цифровой подписью\n• Кнопка «Отчёт об ошибке» на странице «Помощник»",
+  "en": "• Uploads survive a lost connection: they continue from the same place and never post twice\n• Auto-cutting skips streams that already have clips\n• The app no longer hangs on exit and opens again\n• The phone page recovers after a failure, new icon\n• The helper outlines whatever you ask it to show\n• “Getting started”: first steps on the Home page\n• Social network keys are encrypted, updates are digitally signed\n• “Error report” button on the Helper page"
  }
 }
