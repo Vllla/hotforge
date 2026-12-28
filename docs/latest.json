@@ -1,0 +1,12 @@
+{
+ "version": "0.9.10",
+ "base": "0.9.9",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.10/HotForge-0.9.10-update.exe",
+ "size": 7534516,
+ "sha256": "d4420a660870ec2daa54f0c75090192851f32e4c3dd3afe9dc2a2bf7a18a9acd",
+ "notes": {
+  "uk": "• Музика під настрій кожного кліпу\n• Мат закривається акуратно: шість звуків на вибір і зірочки в тексті\n• Хештеги, які справді шукають, і чіпкі назви\n• Мітки на кліпах: чекає рішення, у черзі, викладено\n• Кеш показує, які стріми вже не потрібні\n• Стрічка на телефоні більше не зависає\n• Програма оновлюється сама, без завантаження 10 ГБ",
+  "ru": "• Музыка под настроение каждого клипа\n• Мат закрывается аккуратно: шесть звуков на выбор и звёздочки в тексте\n• Хештеги, которые правда ищут, и цепляющие названия\n• Метки на клипах: ждёт решения, в очереди, выложен\n• Кэш показывает, какие стримы уже не нужны\n• Лента на телефоне больше не зависает\n• Программа обновляется сама, без загрузки 10 ГБ",
+  "en": "• Music that fits the mood of each clip\n• Neater censoring: six sounds to choose from and asterisks in the text\n• Hashtags people really search for, and catchier titles\n• Labels on clips: to review, queued, posted\n• The cache shows which streams are no longer needed\n• The phone feed no longer freezes\n• The app updates itself without downloading 10 GB"
+ }
+}
