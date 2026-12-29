@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HotForge</title>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #14161f; color: #eef0f7; font: 17px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 420px; padding: 32px; text-align: center; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+p { color: #a9b0c6; margin: 0 0 20px; }
+a { display: inline-block; padding: 11px 22px; border-radius: 10px; background: #27a862; color: #fff; text-decoration: none; font-weight: 600; }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main><h1 id="h">HotForge</h1><p id="t"></p><a id="b" hidden rel="noreferrer"></a></main>
+<script>
+// Buffer вміє повернути людину лише на https-сторінку. Ця сторінка нічого не зберігає й нікуди не надсилає:
+// вона передає відповідь програмі HotForge на цьому ж комп'ютері (127.0.0.1). Без самої програми код нічого не вартий (PKCE).
+(function () {
+  var T = {
+    uk: ["Повертаємось у програму…", "Якщо нічого не відбувається, натисни кнопку.", "Повернутися в HotForge", "Цю сторінку відкриває програма", "Відкрий HotForge → «Публікація» і натисни «Підключити» ще раз."],
+    ru: ["Возвращаемся в программу…", "Если ничего не происходит, нажми кнопку.", "Вернуться в HotForge", "Эту страницу открывает программа", "Открой HotForge → «Публикация» и нажми «Подключить» ещё раз."],
+    en: ["Going back to the app…", "If nothing happens, press the button.", "Back to HotForge", "This page is opened by the app", "Open HotForge → Publishing and press Connect again."]
+  };
+  var lang = (navigator.language || "en").slice(0, 2), t = T[lang] || T.en, $ = function (id) { return document.getElementById(id); };
+  document.documentElement.lang = T[lang] ? lang : "en";
+  var q = new URLSearchParams(location.search), m = /^(\d{4,5})\.([\w-]{16,64})$/.exec(q.get("state") || "");
+  var port = m ? +m[1] : 0, code = q.get("code"), error = q.get("error");
+  history.replaceState(null, "", location.pathname);
+  if (port < 1024 || port > 65535 || !(code || error)) { $("h").textContent = t[3]; $("t").textContent = t[4]; return; }
+  var out = new URLSearchParams({ state: m[2] });
+  out.set(code ? "code" : "error", code || error);
+  var url = "http://127.0.0.1:" + port + "/?" + out;
+  $("h").textContent = t[0]; $("t").textContent = t[1]; $("b").textContent = t[2]; $("b").href = url; $("b").hidden = false;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>
