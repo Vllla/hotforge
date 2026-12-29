@@ -1,13 +1,13 @@
 {
- "version": "0.9.12",
+ "version": "0.9.13",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.12/HotForge-0.9.12-update.exe",
- "size": 8519147,
- "sha256": "d3fa12715a48acc840c699f3eb7474d5ffb47573147cbfafca227e8163bdf0c0",
- "sig": "5635a74d3a04f05835465f5f503e7c4886cb91e1f9af3e6f6b579ac7a27d0b1805b6430a9aac6ea79721114c2f061ae85868cb725538c1a811216344ab957a04",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.13/HotForge-0.9.13-update.exe",
+ "size": 8530516,
+ "sha256": "7fc08069fc48f375617cef2bae776adff9b6e9c14e975b1c44812e74dcd1aec9",
+ "sig": "ddd0969c869b7a1f60b86adedb8c8bb67e2b71b9856e73dbb9676dfab0d86e8f38c2451af963455876e500275ee7475eee8f398d440d4787b0222270e9fa3803",
  "notes": {
-  "uk": "• Викладання переживає обрив інтернету: продовжує з того самого місця й не викладає двічі\n• Автонарізка пропускає стріми, з яких уже є кліпи\n• Програма більше не зависає на виході й відкривається знову\n• Телефон сам знаходить програму після збою, нова іконка\n• Помічник обводить рамкою все, що просиш показати\n• «З чого почати»: підказки для новачка на «Головній»\n• Ключі соцмереж зашифровано, оновлення — з цифровим підписом\n• Кнопка «Звіт про помилку» на сторінці «Помічник»",
-  "ru": "• Публикация переживает обрыв интернета: продолжает с того же места и не выкладывает дважды\n• Автонарезка пропускает стримы, из которых уже есть клипы\n• Программа больше не зависает при выходе и открывается снова\n• Телефон сам находит программу после сбоя, новая иконка\n• Помощник обводит рамкой всё, что просишь показать\n• «С чего начать»: подсказки для новичка на «Главной»\n• Ключи соцсетей зашифрованы, обновления — с цифровой подписью\n• Кнопка «Отчёт об ошибке» на странице «Помощник»",
-  "en": "• Uploads survive a lost connection: they continue from the same place and never post twice\n• Auto-cutting skips streams that already have clips\n• The app no longer hangs on exit and opens again\n• The phone page recovers after a failure, new icon\n• The helper outlines whatever you ask it to show\n• “Getting started”: first steps on the Home page\n• Social network keys are encrypted, updates are digitally signed\n• “Error report” button on the Helper page"
+  "uk": "• «Потужність»: режими «Покій», «Середній» і «Ультра» — скільки комп'ютера віддати нарізці\n• «Публікація»: зрозумілі плитки каналів, черга по днях, скільки кліпів на день і о котрій\n• «Готові кліпи»: фільтр за стрімером, кнопка «Нові», порядок за датою\n• «Розібрати нові»: кліпи без рішення підряд на весь екран\n• «Продовжити»: перервана нарізка йде далі з того самого кліпу\n• Ігри з вебкою: стрімер більший, верх гри видно повністю\n• Тема міняється майже миттєво, «Оновити» одразу бере свіжі перегляди й лайки\n• Курсор більше не застрягає «рукою» після перегляду кліпу",
+  "ru": "• «Мощность»: режимы «Покой», «Средний» и «Ультра» — сколько компьютера отдать нарезке\n• «Публикация»: понятные плитки каналов, очередь по дням, сколько клипов в день и во сколько\n• «Готовые клипы»: фильтр по стримеру, кнопка «Новые», порядок по дате\n• «Разобрать новые»: клипы без решения подряд на весь экран\n• «Продолжить»: прерванная нарезка идёт дальше с того же клипа\n• Игры с вебкой: стример крупнее, верх игры виден полностью\n• Тема меняется почти мгновенно, «Обновить» сразу берёт свежие просмотры и лайки\n• Курсор больше не застревает «рукой» после просмотра клипа",
+  "en": "• “Power”: Calm, Medium and Ultra modes — how much of the computer cutting may use\n• Publishing: clear channel tiles, a queue by day, how many clips a day and at what times\n• Finished clips: filter by streamer, a “New” button, order by date\n• “Review new”: undecided clips one after another, full screen\n• “Continue”: interrupted cutting goes on from the same clip\n• Games with a webcam: a bigger streamer and the whole top of the game visible\n• The theme switches almost instantly, “Refresh” gets fresh views and likes at once\n• The pointer no longer stays a hand after watching a clip"
  }
 }
