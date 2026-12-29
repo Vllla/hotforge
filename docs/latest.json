@@ -1,13 +1,13 @@
 {
- "version": "0.9.13",
+ "version": "0.9.14",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.13/HotForge-0.9.13-update.exe",
- "size": 8530516,
- "sha256": "7fc08069fc48f375617cef2bae776adff9b6e9c14e975b1c44812e74dcd1aec9",
- "sig": "ddd0969c869b7a1f60b86adedb8c8bb67e2b71b9856e73dbb9676dfab0d86e8f38c2451af963455876e500275ee7475eee8f398d440d4787b0222270e9fa3803",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.14/HotForge-0.9.14-update.exe",
+ "size": 8562918,
+ "sha256": "c19dd98fe9fd1d1a979c311f761017c9fb44a5d3ec945e4c094c8f9fa0ebe62c",
+ "sig": "afc2199160e3665a8dd3aecc1921a0122e0b8f7c11c06a10b974743aa1fedae99cd6077c930b3aa377001a5e2bd9f39aa42e5d3a24ac9cc8628fcfdb65f89e00",
  "notes": {
-  "uk": "• «Потужність»: режими «Покій», «Середній» і «Ультра» — скільки комп'ютера віддати нарізці\n• «Публікація»: зрозумілі плитки каналів, черга по днях, скільки кліпів на день і о котрій\n• «Готові кліпи»: фільтр за стрімером, кнопка «Нові», порядок за датою\n• «Розібрати нові»: кліпи без рішення підряд на весь екран\n• «Продовжити»: перервана нарізка йде далі з того самого кліпу\n• Ігри з вебкою: стрімер більший, верх гри видно повністю\n• Тема міняється майже миттєво, «Оновити» одразу бере свіжі перегляди й лайки\n• Курсор більше не застрягає «рукою» після перегляду кліпу",
-  "ru": "• «Мощность»: режимы «Покой», «Средний» и «Ультра» — сколько компьютера отдать нарезке\n• «Публикация»: понятные плитки каналов, очередь по дням, сколько клипов в день и во сколько\n• «Готовые клипы»: фильтр по стримеру, кнопка «Новые», порядок по дате\n• «Разобрать новые»: клипы без решения подряд на весь экран\n• «Продолжить»: прерванная нарезка идёт дальше с того же клипа\n• Игры с вебкой: стример крупнее, верх игры виден полностью\n• Тема меняется почти мгновенно, «Обновить» сразу берёт свежие просмотры и лайки\n• Курсор больше не застревает «рукой» после просмотра клипа",
-  "en": "• “Power”: Calm, Medium and Ultra modes — how much of the computer cutting may use\n• Publishing: clear channel tiles, a queue by day, how many clips a day and at what times\n• Finished clips: filter by streamer, a “New” button, order by date\n• “Review new”: undecided clips one after another, full screen\n• “Continue”: interrupted cutting goes on from the same clip\n• Games with a webcam: a bigger streamer and the whole top of the game visible\n• The theme switches almost instantly, “Refresh” gets fresh views and likes at once\n• The pointer no longer stays a hand after watching a clip"
+  "uk": "• TikTok публікує сам, з описом і хештегами: підключення кнопкою через безкоштовний Buffer\n• Реклама в кліпах: твій банер із паузою, коли стрімер мовчить або через рівний час\n• «Публікація» для багатьох каналів: кольори мереж, вибір каналів для стрімера, пошук кліпів\n• Стилі заголовка видно одразу в списку\n• «Вимкнути комп'ютер» показує, скільки кліпів ще чекають публікації\n• Після оновлення програма знову відкривається сама\n• «Помічник» знає про все нове",
+  "ru": "• TikTok публикует сам, с описанием и хештегами: подключение кнопкой через бесплатный Buffer\n• Реклама в клипах: твой баннер с паузой, когда стример молчит или через равное время\n• «Публикация» для многих каналов: цвета сетей, выбор каналов для стримера, поиск клипов\n• Стили заголовка видно сразу в списке\n• «Выключить компьютер» показывает, сколько клипов ещё ждут публикации\n• После обновления программа снова открывается сама\n• «Помощник» знает обо всём новом",
+  "en": "• TikTok posts by itself, with description and hashtags: connect with one button through the free Buffer\n• Ads in clips: your banner with a pause, while the streamer is silent, or at equal intervals\n• Publishing for many channels: network colours, picking channels per streamer, clip search\n• Title styles are shown right in the list\n• “Turn off the computer” shows how many clips still wait to be published\n• After an update the program opens again by itself\n• The Helper knows about everything new"
  }
 }
