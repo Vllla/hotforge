@@ -96,10 +96,12 @@
 
   // калькулятор часу (числа з інструкції програми)
   const calc = $('#calc');
-  if (calc) { const M = { two: [15, 20], norm: [20, 40], full: [27, 27] }; let m = 'two';
-    const f = x => { x = Math.round(x); return x < 60 ? x + ' ' + MIN : Math.floor(x / 60) + ' ' + HOUR + (x % 60 ? ' ' + x % 60 + ' ' + MIN : ''); };
-    const go = () => { const h = +$('#ch').value, n = +$('#cn').value, a = M[m][0] * h + n * (1 + 10 / 60), b = M[m][1] * h + n * (1.5 + 20 / 60); $('#chv').textContent = (EN ? String(h) : String(h).replace('.', ',')) + ' ' + HOUR; $('#cnv').textContent = n; $('#cr').textContent = f(a) + ' – ' + f(b); $$('[data-m]', calc).forEach(x => x.setAttribute('aria-pressed', x.dataset.m === m)); };
-    calc.oninput = go; calc.onclick = e => { if (e.target.dataset.m) { m = e.target.dataset.m; go(); } }; go(); }
+  if (calc) { const M = { two: [15, 20], norm: [20, 40], full: [27, 27] }; let m = 'two', p = 'calm';
+    // режими: у скільки разів довше [розпізнавання, монтаж]. Заміряно 29.12 на цьому ноутбуці: «Покій» — 3 потоки замість 4 (×1,14) і монтаж 45 с проти 43, та ще перерви 5/1 (×1,2)
+    const P = { calm: [1.37, 1.26], mid: [1, 1], ultra: [1, .98] };
+    const f = x => { x = Math.round(x); return (x < 60 ? x + ' ' + MIN : Math.floor(x / 60) + ' ' + HOUR + (x % 60 ? ' ' + x % 60 + ' ' + MIN : '')).replace(/ /g, '\u00a0'); };
+    const go = () => { const h = +$('#ch').value, n = +$('#cn').value, a = M[m][0] * P[p][0] * h + n * P[p][1] * (1 + 10 / 60), b = M[m][1] * P[p][0] * h + n * P[p][1] * (1.5 + 20 / 60); $('#chv').textContent = (EN ? String(h) : String(h).replace('.', ',')) + ' ' + HOUR; $('#cnv').textContent = n; $('#cr').textContent = f(a) + ' – ' + f(b); $$('[data-m]', calc).forEach(x => x.setAttribute('aria-pressed', x.dataset.m === m)); $$('[data-p]', calc).forEach(x => x.setAttribute('aria-pressed', x.dataset.p === p)); $$('[data-note]', calc).forEach(x => { x.hidden = x.dataset.note !== p; }); };
+    calc.oninput = go; calc.onclick = e => { const d = e.target.dataset; if (d.m || d.p) { m = d.m || m; p = d.p || p; go(); } }; go(); }
 
   // пошук: можливості та питання
   const q = $('#q');

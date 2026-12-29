@@ -39,7 +39,7 @@ main{margin-left:232px}
 .card{border-radius:16px;border:1px solid var(--cardb);border-top-color:var(--cardhi);background:linear-gradient(var(--card1),var(--card2));padding:24px;box-shadow:0 6px 20px #0002}
 .num{display:inline-grid;place-items:center;width:32px;height:32px;flex:none;border-radius:16px;color:#fff;font-weight:700;font-size:15px;background:linear-gradient(#ee5262,#d32a3e)}
 .seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{min-height:44px;padding:8px 14px;border-radius:9px;border:1px solid var(--inb);background:var(--in);color:var(--text2);font:15px "Segoe UI",system-ui,sans-serif;cursor:pointer}
-.seg button:hover{background:var(--hover)}.seg button[aria-pressed=true],.seg button[aria-selected=true]{color:#fff;font-weight:600;border-color:#ff6474;border-bottom:2px solid #a52534;background:linear-gradient(#e84557,#cf2d41)}
+.pnote{margin:10px 0 0;min-height:3em;color:var(--text2)}.seg button:hover{background:var(--hover)}.seg button[aria-pressed=true],.seg button[aria-selected=true]{color:#fff;font-weight:600;border-color:#ff6474;border-bottom:2px solid #a52534;background:linear-gradient(#e84557,#cf2d41)}
 input[type=text],input[type=search]{width:100%;min-height:46px;font:16px "Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--in);border:1px solid var(--inb);border-radius:10px;padding:8px 14px}
 input::placeholder{color:var(--muted);opacity:1}
 input[type=range]{width:100%;accent-color:var(--accent);height:32px;margin:0;cursor:pointer}
