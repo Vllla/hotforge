@@ -1,13 +1,13 @@
 {
- "version": "0.9.14",
+ "version": "0.9.15",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.14/HotForge-0.9.14-update.exe",
- "size": 8562918,
- "sha256": "c19dd98fe9fd1d1a979c311f761017c9fb44a5d3ec945e4c094c8f9fa0ebe62c",
- "sig": "afc2199160e3665a8dd3aecc1921a0122e0b8f7c11c06a10b974743aa1fedae99cd6077c930b3aa377001a5e2bd9f39aa42e5d3a24ac9cc8628fcfdb65f89e00",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.15/HotForge-0.9.15-update.exe",
+ "size": 8557407,
+ "sha256": "641e145f4754bcd6cb30102a6e8124eb829c766327376485a8b07cd6510a29a1",
+ "sig": "6ef7418dd7d5ce41ad3564a4a9141c35ceb69204a292d48d6306d8c2c2eb083f1c1fce4cdc18e1d9ebc710b5e9f4193889580df51325829c7e9a39ad66372f0a",
  "notes": {
-  "uk": "• TikTok публікує сам, з описом і хештегами: підключення кнопкою через безкоштовний Buffer\n• Реклама в кліпах: твій банер із паузою, коли стрімер мовчить або через рівний час\n• «Публікація» для багатьох каналів: кольори мереж, вибір каналів для стрімера, пошук кліпів\n• Стилі заголовка видно одразу в списку\n• «Вимкнути комп'ютер» показує, скільки кліпів ще чекають публікації\n• Після оновлення програма знову відкривається сама\n• «Помічник» знає про все нове",
-  "ru": "• TikTok публикует сам, с описанием и хештегами: подключение кнопкой через бесплатный Buffer\n• Реклама в клипах: твой баннер с паузой, когда стример молчит или через равное время\n• «Публикация» для многих каналов: цвета сетей, выбор каналов для стримера, поиск клипов\n• Стили заголовка видно сразу в списке\n• «Выключить компьютер» показывает, сколько клипов ещё ждут публикации\n• После обновления программа снова открывается сама\n• «Помощник» знает обо всём новом",
-  "en": "• TikTok posts by itself, with description and hashtags: connect with one button through the free Buffer\n• Ads in clips: your banner with a pause, while the streamer is silent, or at equal intervals\n• Publishing for many channels: network colours, picking channels per streamer, clip search\n• Title styles are shown right in the list\n• “Turn off the computer” shows how many clips still wait to be published\n• After an update the program opens again by itself\n• The Helper knows about everything new"
+  "uk": "• Кліпи виходять і з вимкненим ноутбуком: HotForge віддає їх YouTube і TikTok заздалегідь (☁ у «Публікації»)\n• «Автонарізка» тепер відкриває вікно: що ріжеться зараз, що в черзі, і будь-який стрім можна прибрати, пересунути чи пропустити\n• Перегляди TikTok рахуються самі, без зайвих повідомлень про помилку\n• Субтитри можна перекладати нейромережею: вмикається у вікні «Нейромережі»\n• Озвучку прибрано: програма стала простішою\n• «Помічник» знає про все нове",
+  "ru": "• Клипы выходят и с выключенным ноутбуком: HotForge отдаёт их YouTube и TikTok заранее (☁ в «Публикации»)\n• «Автонарезка» теперь открывает окно: что режется сейчас, что в очереди, и любой стрим можно убрать, передвинуть или пропустить\n• Просмотры TikTok считаются сами, без лишних сообщений об ошибке\n• Субтитры можно переводить нейросетью: включается в окне «Нейросети»\n• Озвучка убрана: программа стала проще\n• «Помощник» знает обо всём новом",
+  "en": "• Clips go out even with the laptop off: HotForge hands them to YouTube and TikTok in advance (☁ in Publishing)\n• Auto-cutting now opens a window: what is being cut, what is queued, and any stream can be removed, moved or skipped\n• TikTok views are counted automatically, without false error messages\n• Subtitles can be translated by an AI service: turn it on in the AI window\n• Voice-over is removed: the app is simpler\n• The Helper knows about everything new"
  }
 }
