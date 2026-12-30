@@ -1,13 +1,13 @@
 {
- "version": "0.9.15",
+ "version": "0.9.16",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.15/HotForge-0.9.15-update.exe",
- "size": 8557407,
- "sha256": "641e145f4754bcd6cb30102a6e8124eb829c766327376485a8b07cd6510a29a1",
- "sig": "6ef7418dd7d5ce41ad3564a4a9141c35ceb69204a292d48d6306d8c2c2eb083f1c1fce4cdc18e1d9ebc710b5e9f4193889580df51325829c7e9a39ad66372f0a",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.16/HotForge-0.9.16-update.exe",
+ "size": 8651485,
+ "sha256": "655803cf370ed62b5266c129114007269ff3242558f2c874208f663c6a0363a6",
+ "sig": "c5b23d1ea262928c1795e0e568edff5d7cf493b6b8542fd203c78f23ee5332a50fc0552ac79e9bc9968a596390716342fb5247ea1b2e6800e336e35c02de130f",
  "notes": {
-  "uk": "• Кліпи виходять і з вимкненим ноутбуком: HotForge віддає їх YouTube і TikTok заздалегідь (☁ у «Публікації»)\n• «Автонарізка» тепер відкриває вікно: що ріжеться зараз, що в черзі, і будь-який стрім можна прибрати, пересунути чи пропустити\n• Перегляди TikTok рахуються самі, без зайвих повідомлень про помилку\n• Субтитри можна перекладати нейромережею: вмикається у вікні «Нейромережі»\n• Озвучку прибрано: програма стала простішою\n• «Помічник» знає про все нове",
-  "ru": "• Клипы выходят и с выключенным ноутбуком: HotForge отдаёт их YouTube и TikTok заранее (☁ в «Публикации»)\n• «Автонарезка» теперь открывает окно: что режется сейчас, что в очереди, и любой стрим можно убрать, передвинуть или пропустить\n• Просмотры TikTok считаются сами, без лишних сообщений об ошибке\n• Субтитры можно переводить нейросетью: включается в окне «Нейросети»\n• Озвучка убрана: программа стала проще\n• «Помощник» знает обо всём новом",
-  "en": "• Clips go out even with the laptop off: HotForge hands them to YouTube and TikTok in advance (☁ in Publishing)\n• Auto-cutting now opens a window: what is being cut, what is queued, and any stream can be removed, moved or skipped\n• TikTok views are counted automatically, without false error messages\n• Subtitles can be translated by an AI service: turn it on in the AI window\n• Voice-over is removed: the app is simpler\n• The Helper knows about everything new"
+  "uk": "• Кожен стрім у черзі можна налаштувати окремо: натисни на нього й вибери, скільки кліпів, які субтитри, музику й заголовок\n• Нове вікно «Кого нарізати»: видно, скільки в кожного нових стрімів і переглядів, і можна вибрати конкретні стріми\n• У вікні «Автонарізка» видно етап поточного стріму; його можна відкласти або скасувати\n• Стилі субтитрів у списку намальовані так, як будуть у кліпі\n• «Готові кліпи» відкриваються одразу на всіх кліпах",
+  "ru": "• Каждый стрим в очереди можно настроить отдельно: нажми на него и выбери, сколько клипов, какие субтитры, музыку и заголовок\n• Новое окно «Кого нарезать»: видно, сколько у каждого новых стримов и просмотров, и можно выбрать конкретные стримы\n• В окне «Автонарезка» виден этап текущего стрима; его можно отложить или отменить\n• Стили субтитров в списке нарисованы так, как будут в клипе\n• «Готовые клипы» открываются сразу на всех клипах",
+  "en": "• Every stream in the queue can be set up separately: click it and choose how many clips, which subtitles, music and title\n• New “Who to cut” window: see how many new streams and views each streamer has, and pick exact streams\n• The Auto-cutting window shows the stage of the current stream; you can postpone or cancel it\n• Subtitle styles in the list are drawn the way they will look in the clip\n• Finished clips open on all clips at once"
  }
 }
