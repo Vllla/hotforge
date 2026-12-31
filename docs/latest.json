@@ -1,13 +1,13 @@
 {
- "version": "0.9.16",
+ "version": "0.9.17",
  "base": "0.9.9",
- "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.16/HotForge-0.9.16-update.exe",
- "size": 8651485,
- "sha256": "655803cf370ed62b5266c129114007269ff3242558f2c874208f663c6a0363a6",
- "sig": "c5b23d1ea262928c1795e0e568edff5d7cf493b6b8542fd203c78f23ee5332a50fc0552ac79e9bc9968a596390716342fb5247ea1b2e6800e336e35c02de130f",
+ "url": "https://github.com/Vllla/hotforge/releases/download/v0.9.17/HotForge-0.9.17-update.exe",
+ "size": 8690123,
+ "sha256": "4b54a3dbc091cf4d2c2b6c9eb6d0a004b7f47a10e50ebe145b67a2c8b043fb71",
+ "sig": "6df46105bd216cd3e06eb98328587ddf713d32eda01e01c77c2c3fcf5c4d9596d9093ef5ce33734d989c29cd80f7a101ae827780b81e92b4af01aedbf7786304",
  "notes": {
-  "uk": "• Кожен стрім у черзі можна налаштувати окремо: натисни на нього й вибери, скільки кліпів, які субтитри, музику й заголовок\n• Нове вікно «Кого нарізати»: видно, скільки в кожного нових стрімів і переглядів, і можна вибрати конкретні стріми\n• У вікні «Автонарізка» видно етап поточного стріму; його можна відкласти або скасувати\n• Стилі субтитрів у списку намальовані так, як будуть у кліпі\n• «Готові кліпи» відкриваються одразу на всіх кліпах",
-  "ru": "• Каждый стрим в очереди можно настроить отдельно: нажми на него и выбери, сколько клипов, какие субтитры, музыку и заголовок\n• Новое окно «Кого нарезать»: видно, сколько у каждого новых стримов и просмотров, и можно выбрать конкретные стримы\n• В окне «Автонарезка» виден этап текущего стрима; его можно отложить или отменить\n• Стили субтитров в списке нарисованы так, как будут в клипе\n• «Готовые клипы» открываются сразу на всех клипах",
-  "en": "• Every stream in the queue can be set up separately: click it and choose how many clips, which subtitles, music and title\n• New “Who to cut” window: see how many new streams and views each streamer has, and pick exact streams\n• The Auto-cutting window shows the stage of the current stream; you can postpone or cancel it\n• Subtitle styles in the list are drawn the way they will look in the clip\n• Finished clips open on all clips at once"
+  "uk": "• «Моя розкладка»: сам розстав мишкою вебку, стрім, залипалку й написи; готовий кліп міняється однією кнопкою «Настроїти»\n• «Розібрати нові» гортається, як стрічка в ТікТоці\n• Instagram Reels можна підключити через Buffer, без сторінки Facebook\n• «Публікація»: пауза каналу однією кнопкою, перегляди, лайки й підписники на плитках, помилки видно одразу\n• «Прибрати опубліковані» більше не губить переглядів, раніше загублені повертаються\n• «Автонарізка» показує, скільки приблизно часу лишилось\n• В іграх вебка більша й нижче\n• Кольорові сповіщення: зелене — опубліковано, червоне — ні",
+  "ru": "• «Моя раскладка»: сам расставь мышкой вебку, стрим, залипалку и надписи; готовый клип меняется одной кнопкой «Настроить»\n• «Разобрать новые» листается, как лента в ТикТоке\n• Instagram Reels можно подключить через Buffer, без страницы Facebook\n• «Публикация»: пауза канала одной кнопкой, просмотры, лайки и подписчики на плитках, ошибки видно сразу\n• «Убрать опубликованные» больше не теряет просмотры, раньше потерянные возвращаются\n• «Автонарезка» показывает, сколько примерно времени осталось\n• В играх вебка больше и ниже\n• Цветные уведомления: зелёное — опубликовано, красное — нет",
+  "en": "• My layout: place the webcam, stream, filler and captions with the mouse; a finished clip changes with one Adjust button\n• Review new clips now scrolls like a TikTok feed\n• Instagram Reels can be connected through Buffer, without a Facebook page\n• Publishing: pause a channel with one button, views, likes and followers on the tiles, errors are visible at once\n• Clearing published clips no longer loses views, and lost ones come back\n• Auto-cutting shows roughly how much time is left\n• The webcam is bigger and lower in games\n• Coloured notifications: green for published, red for not"
  }
 }
